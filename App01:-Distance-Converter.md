@@ -44,24 +44,24 @@ The Application should:
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
-| 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 |  | |
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  | |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 |  | |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 |  | |
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 |  | |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
+| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0  | ok |
+| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0  | ok|
+| 05 | Miles to Metres | miles = 1.0 | 1609.34 |1609.34  |ok |
+| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69   | ok|
+| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  1.0 |ok |
+| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0  |ok |
+| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok|
+| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok|
+| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 |ok |
+| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok|
 
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message |  | |
-| 02 | Invalid unit | choice = 55 | Error Message |  | |
-| 03 | Invalid number | choice = "miles" | Error Message |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message | Error Message | ok|
+| 02 | Invalid unit | choice = 55 | Error Message |Error Message  | ok |
+| 03 | Invalid number | choice = "miles" | Error Message | Error Message | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

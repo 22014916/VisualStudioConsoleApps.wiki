@@ -59,7 +59,7 @@ The Application should:
 ## Invalid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message | Error Message | ok|
+| 01 | Invalid distance | miles = 1.0m | Error Message | System crashed | fail |
 | 02 | Invalid unit | choice = 55 | Error Message |Error Message  | ok |
 | 03 | Invalid number | choice = "miles" | Error Message | Error Message | ok |
 ## Evaluation (20 Marks)

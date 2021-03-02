@@ -49,7 +49,7 @@ The Application should:
 ![Screen Shot](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/INVALID%20UNIT.PNG)
 ![Screen Shot](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/METRES%20TO%20MILES%202.0.PNG)
 ## Unit Testing (24 Marks)
-![Unit Testing](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/UnitTests-App01.jpg)
+![Unit Testing](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Unit%20Testing.PNG)
 
 *This screen shot needs replacing by the students own unit testing*
 ## Testing: Black Box (30 Marks)

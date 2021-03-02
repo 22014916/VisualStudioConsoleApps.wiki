@@ -77,9 +77,9 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message | Error Message | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. While loop so you have a restart option, needs a website
+2. Add more units, 
+3. needs a website, 
+4. Add an opportunity to return to choice if invalid choice or wrong
+5. Confirming message when choosing units.
 

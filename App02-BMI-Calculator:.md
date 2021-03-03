@@ -45,11 +45,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![BMI Calculator IMPERIAL](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Testing%20IMPERIALL.PNG) 
    
 ### Web Screen Shots (12 Marks)
-*Please replace these examples*    
+*Please replace these examples* 
 
-![Web Interface 1](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Web%20interface%202.0.PNG)  
+![Web Interface 1](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Web%20Interface%201.0.PNG)   
 
-    
+![Web Interface 2](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Web%20interface%202.0.PNG)  
+
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
 ### Black Box **OR** Unit Tests (48 Marks)

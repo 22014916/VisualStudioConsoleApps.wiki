@@ -57,19 +57,30 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Valid Data
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 | 10560 | ok |
-| 03 | Feet to Miles | feet = 5280 | 1.0 | 1.0  | ok |
-| 04 | Feet to Miles | feet = 10560 | 2.0 | 2.0  | ok|
-| 05 | Miles to Metres | miles = 1.0 | 1609.34 |1609.34  |ok |
-| 06 | Miles to Metres | miles = 1.0 | 3218.69 | 3218.69   | ok|
-| 07 | Metres to Miles | metres = 1609.34 | 1.0 |  1.0 |ok |
-| 08 | Miles to Metres | metres = 3218.69 | 2.0 | 2.0  |ok |
-| 09 | Metres to Feet | metres = 1.0 | 3.28084 | 3.28084 | ok|
-| 10 | Metres to Feet | metres = 2.0 | 6.56168 | 6.56168 | ok|
-| 11 | Feet to Metres | feet = 3.28084 | 1.0 | 1.0 |ok |
-| 12 | Feet to Metres | feet = 6.56168 | 2.0 | 2.0 | ok|
-
+| 01 | Metric - Underweight | 45.5kg 157.4cm | 18 | 18 | ok|
+| 02 | Metric - Underweight | 68.2kg 193cm | 18 | 18 | ok |
+| 03 | Metric - Healthy | 45.5kg 152.4cm | 19 | 19 | ok|
+| 04 | Metric - Healthy | 90.9kg 193cm | 24 | 24 | ok |
+| 05 | Metric - Overweight | 59.1kg 152.4cm | 25 | 25 | ok |
+| 06 | Metric - Overweight | 97.7kg 193cm | 29 | 29 | ok |
+| 07 | Metric - Obese | 70.5kg 152.4cm | 30 | 30 | ok |
+| 08 | Metric - Obese | 97.7kg 180.3cm | 34 | 34 | ok |
+| 09 | Metric - Obese level 2 | 93.2kg 152.4cm | 35 | 36 | ok |
+| 10 | Metric - Obese level 2 | 97.7kg 154.9cm | 39 | 39 |  ok |
+| 11 | Metric - Obese level 3 | 93.2kg 152.4cm | 40 | 40 | ok |
+| 12 | Metric - Obese level 3 | 97.7kg 154.9cm | 42 | 42 | ok |
+| 13 | Imperial - Underweight | 100lbs 62inch | 18 | 18 | ok |
+| 14 | Imperial - Underweight | 150lbs 76inch | 18 | 18 | ok |
+| 15 | Imperial - Healthy | 100lbs 60inch | 19 | 19 | ok |
+| 16 | Imperial - Healthy | 200lbs 76inch | 24 | 24 | ok |
+| 17 | Imperial - Overweight | 130lbs 60inch | 25 | 25 | ok |
+| 18 | Imperial - Overweight | 215lbs 72inch | 29 | 29 | ok  |
+| 19 | Imperial - Obese | 215lbs 71inch | 30 | 30 | ok |
+| 20 | Imperial - Obese | 175lbs 60inch | 34 | 34 | ok |
+| 21 | Imperial - Obese level 2 | 215lbs 65inch | 35 | 35 | ok |
+| 22 | Imperial - Obese level 2 | 200lbs 60inch | 39 | 39 | ok |
+| 23 | Imperial - Obese level 3 | 215lbs 61inch | 40 | 40 | ok |
+| 24 | Imperial - Obese level 3 | 215lbs 60inch | 42 | 42 | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. An improvement to the BMI Calculator would be to include gender in it. A limitation to this will be that the BMI doesn't take in accordance with a person's muscle mass so athletes and people with a large muscle mass would have a problem of the BMI giving them an Overweight output as their BMI.

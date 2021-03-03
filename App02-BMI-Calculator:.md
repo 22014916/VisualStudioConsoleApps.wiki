@@ -72,8 +72,12 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. An improvement to the BMI Calculator would be to include gender in it to it aswell, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. An improvement to the BMI Calculator would be to include gender in it. A limitation to this will be that the BMI doesn't take in accordance with a person's muscle mass so athletes and people with a large muscle mass would have a problem of the BMI giving them an Overweight output as their BMI.
+
+2. An improvement would be to add the user's ethnic group. A limitation is that it isn't very user-friendly and will crash the system if entered in not appropriate inputs.
+
+3. An improvement would be for the user to be able to input add their age, A limitation of the BMI is for a full analysis of health risk, a clinical evaluation including BMI, the distribution of body fat, waist/hip ratio, clinical status, and family history should be taken into account and the BMI does not do that.
+
+4. An improvement would be to add an option for the user's activity level. Such as Inactive(30min exercise weekly) Moderate active(60min exercise weekly) and Active(Over a 1hour of exercise weekly) etc. 
+
+5. An improvement can be to add a reset function to so if the user wanted to redo their inputs they could. Another limitation of the 

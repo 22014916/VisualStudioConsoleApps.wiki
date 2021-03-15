@@ -26,6 +26,11 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 ### Example Screen Shots (36 Marks)
 *Screen shots to be inserted by the student, should include examples of each of the features and the student's name*
+
+![BMI Calculator METRIC](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Testing%20Screenshit.PNG)
+
+![BMI Calculator IMPERIAL](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Testing%20IMPERIALL.PNG) 
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)

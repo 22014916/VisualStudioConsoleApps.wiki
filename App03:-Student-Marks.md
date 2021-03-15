@@ -23,7 +23,7 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ### UML: Class Diagram (16 Marks)
 
-![UML CLASS DIAGRAM: STUDENT MARKS] (https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/UNIT%20TESTING%20STUDENT%20MARKS.PNG) 
+![UML CASS DIAGRAM:](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/UNIT%20TESTING%20STUDENT%20MARKS.PNG) 
 
 ## Testing
 ### Example Screen Shots (36 Marks)

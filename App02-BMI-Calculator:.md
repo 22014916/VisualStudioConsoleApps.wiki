@@ -84,8 +84,20 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 22 | Imperial - Obese level 2 | 200lbs 60inch | 39 | 39 | ok |
 | 23 | Imperial - Obese level 3 | 215lbs 61inch | 40 | 40 | ok |
 | 24 | Imperial - Obese level 3 | 215lbs 60inch | 42 | 42 | ok |
+| 25 | Metric - Too small entered weight KG | 10 | error | error | ok |
+| 26 | Metric - Too high entered weight KG | 1000 | error | error | ok |
+| 27 | Metric - Too small entered height Metres | 0.5 | error | error | ok |
+| 28 | Metric - Too high entered height Metres | 1000 | error | error | ok |
+| 29 | Imperial - Too small entered weight stones | 1 | error | error | ok |
+| 30 | Imperial - Too high entered weight stones | 1000 | error | error | ok |
+| 31 | Imperial - Too small entered weight pounds | 5 | error | error | ok |
+| 32 | Imperial - Too high entered weight pounds | 1000 | error | error | ok |
+| 33 | Imperial - Too small entered height feet | 2 | error | error | ok |
+| 34 | Imperial - Too high entered height feet | 1000 | error | error | ok |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
+
 1. An improvement to the BMI Calculator would be to include gender in it. A limitation to this will be that the BMI doesn't take in accordance with a person's muscle mass so athletes and people with a large muscle mass would have a problem of the BMI giving them an Overweight output as their BMI.
 
 2. An improvement would be to add the user's ethnic group. A limitation is that it isn't very user-friendly and will crash the system if entered in not appropriate inputs.
@@ -94,4 +106,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 4. An improvement would be to add an option for the user's activity level. Such as Inactive(30min exercise weekly) Moderate active(60min exercise weekly) and Active(Over a 1hour of exercise weekly) etc. 
 
-5. An improvement can be to add a reset function to so if the user wanted to redo their inputs they could. Another limitation of the 
+5. An improvement can be to add a reset function to so if the user wanted to redo their inputs they could. Another limitation of the app is that it doesn't take in other genders.

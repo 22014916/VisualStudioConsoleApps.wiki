@@ -99,7 +99,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *The student should add five limitations or useful extensions that could be added to the application*
 
 1.Include links for the user to access further information about their health status after using the calculator
-2.Reset feature, so that the user can start program again without having to close and then restart the program
+
+2.Reset feature, so that the user can start program again without having to close and then restart the program.
+
 3.Should include further options for the user to add their age, gender etc.
-4.Add an error message for when a user inputs the incorrect information, currently it doesn't advise the user of the error and does not reset the program
+
+4.Add an error message for when a user inputs the incorrect information, currently it doesn't advise the user of the error and does not reset the program.
+
 5.Condense the WHO Message or change it so that it appears on more than one line.

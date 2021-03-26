@@ -98,12 +98,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 
-1. An improvement to the BMI Calculator would be to include gender in it. A limitation to this will be that the BMI doesn't take in accordance with a person's muscle mass so athletes and people with a large muscle mass would have a problem of the BMI giving them an Overweight output as their BMI.
-
-2. An improvement would be to add the user's ethnic group. A limitation is that it isn't very user-friendly and will crash the system if entered in not appropriate inputs.
-
-3. An improvement would be for the user to be able to input add their age, A limitation of the BMI is for a full analysis of health risk, a clinical evaluation including BMI, the distribution of body fat, waist/hip ratio, clinical status, and family history should be taken into account and the BMI does not do that.
-
-4. An improvement would be to add an option for the user's activity level. Such as Inactive(30min exercise weekly) Moderate active(60min exercise weekly) and Active(Over a 1hour of exercise weekly) etc. 
-
-5. An improvement can be to add a reset function to so if the user wanted to redo their inputs they could. Another limitation of the app is that it doesn't take in other genders.
+1.Include links for the user to access further information about their health status after using the calculator
+2.Reset feature, so that the user can start program again without having to close and then restart the program
+3.Should include further options for the user to add their age, gender etc.
+4.Add an error message for when a user inputs the incorrect information, currently it doesn't advise the user of the error and does not reset the program
+5.Condense the WHO Message or change it so that it appears on more than one line.

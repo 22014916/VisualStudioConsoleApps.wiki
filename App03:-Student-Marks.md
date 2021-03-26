@@ -35,15 +35,15 @@ The first version of this application will allow a tutor to enter a single mark 
 
 ![STUDENT MARK TESTING SCREENSHOT](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/STUDENT%20MARKS%202.0.PNG) 
 
+![STUDENT MARKS TESTING SCREENSHOT](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/STUDENT%20MARKS%201.0.PNG)
+
 ### Results of Unit Testing (44 Marks)
 ![UNIT TESTING](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Unit%20Testing%20App03.png)
 
-![STUDENT MARKS TESTING SCREENSHOT](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/STUDENT%20MARKS%201.0.PNG)
-
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Create a mobile/ web version. 
+2. Add more students.
+3. Add a pie chart 
+4. Search method for the students 
+5. 

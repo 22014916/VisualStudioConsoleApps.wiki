@@ -46,4 +46,4 @@ The first version of this application will allow a tutor to enter a single mark 
 2. Add more students.
 3. Add a pie chart 
 4. Search method for the students 
-5. 
+5. Show which students got the highest marks and which students got the lowest marks as it doesn't show which students got what percentage of marks

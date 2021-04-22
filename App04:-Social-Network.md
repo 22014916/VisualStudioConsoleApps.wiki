@@ -35,7 +35,7 @@ The user can:-
 
 ![Test 2](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Test%202.png)
 
-![Test 3] (https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Test%203.PNG)
+![Test 3](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Test%203.PNG)
 
 ![Test 4](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Test%204.PNG)
 

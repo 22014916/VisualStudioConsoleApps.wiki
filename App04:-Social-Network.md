@@ -47,9 +47,9 @@ The user can:-
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a web user interface.
+2. Give the option for a private message function
+3. Have an option to edit posts
+4. Have an option to DM a user
+5. Have the option to send friend invites & have friends
 

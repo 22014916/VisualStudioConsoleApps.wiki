@@ -47,12 +47,19 @@ The user can:-
 ### Black Box Testing
 
 | 01 | Post a message | Enter Galimir and Hi | Display the message, the id of the post, the name of the user and also how long ago it was posted | the expected result was met, all the information was displayed | ok |
+
 | 02 | Post an Image | Enter Galimir, Photo1.png and Sun | Should display the id of the post, username, how long ago, the filename and the caption of the post | the expected result was displayed on the screen | ok |
+
 | 03 | Remove a post | 1 | The following post 1 has been removed! and the post will be displayed under that message | The following post 1 has been removed! the post was displayed under the message | ok |
+
 | 04 | Display all posts | 4 | Should display only one posts | Displayed only one post with the ID of 2 | ok |
+
 | 05 | Display by username | Galimir | Should display all posts with username Galimir | Displayed 2 posts with username Galimir | ok |
+
 | 06 | Add a comment to a post | Hello | message hello should be added as a comment for post with ID1 | Comment Hello was added under that  post | ok |
+
 | 07 | Like a post | like post with id 1 | like should be added | it says the post has 1 like | ok |
+
 | 08 | Unlike a post | unlike post with id 1 | should remove the like that was added previously and not print a message for the amount of likes | did not print a message of the amount of likes | ok |
 
 ## Evaluation (20 Marks)

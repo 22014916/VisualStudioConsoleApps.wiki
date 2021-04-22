@@ -26,11 +26,10 @@ The user can:-
 
 ![Use Case Diagram](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.png)
 
-
 *to be inserted by the student*
 ### UML: Class Diagram (14 marks)
 *to be replaced by the student*
-![Class Diagram](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Use%20Case%20Diagram.png)
+![UML Class Diagram](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/UML%20Class%20Diagram.png)
 ## Testing (18 marks)
 
 ![Test 1](https://github.com/22014916/VisualStudioConsoleApps/blob/master/ConsoleAppProject/Images/Test%201.png)
